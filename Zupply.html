@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZUPPLY</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    padding:15px 5%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url('https://images.unsplash.com/photo-1542838132-92c53300491e');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#4caf50;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    margin:5px;
+}
+
+.section{
+    padding:60px 8%;
+}
+
+.section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#2e7d32;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+
+.contact{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:34px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ZUPPLY</div>
+<nav>
+<a href="#about">About</a>
+<a href="#products">Products</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Fresh Vegetables for Restaurants & Hostels</h1>
+<p>Daily Supply • Wholesale Rates • Fast Delivery</p>
+
+<a href="https://wa.me/918985841922" class="btn">WhatsApp Us</a>
+<a href="tel:+918985841922" class="btn">Call Now</a>
+</section>
+
+<section id="about" class="section">
+<h2>About Us</h2>
+<p style="text-align:center; max-width:800px; margin:auto;">
+We supply fresh vegetables directly to restaurants, hostels,
+canteens, cloud kitchens, hotels and catering businesses.
+Our focus is on quality, competitive pricing and reliable delivery.
+</p>
+</section>
+
+<section id="products" class="section">
+<h2>Our Products</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655">
+<h3>Onion</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea">
+<h3>Tomato</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655">
+<h3>Potato</h3>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1615485925873-ecdf6e3dfffd">
+<h3>Ginger & Garlic</h3>
+</div>
+
+</div>
+</section>
+
+<section id="services" class="section">
+<h2>Why Choose Us?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Fresh Stock</h3>
+<p>Daily sourced vegetables.</p>
+</div>
+
+<div class="card">
+<h3>Wholesale Pricing</h3>
+<p>Competitive bulk rates.</p>
+</div>
+
+<div class="card">
+<h3>Fast Delivery</h3>
+<p>Timely delivery every day.</p>
+</div>
+
+<div class="card">
+<h3>Bulk Orders</h3>
+<p>Restaurants, Hostels & Hotels.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="section contact">
+<h2>Contact Us</h2>
+
+<p><strong>Business Name:</strong> ZUPPLY</p>
+<p><strong>Phone:</strong> +91 8985841922</p>
+<p><strong>WhatsApp:</strong> +91 8985841922</p>
+<p><strong>Email:</strong> zupply@gmail.com</p>
+<p><strong>Location:</strong> Hydrabad,Telengana, India</p>
+
+</section>
+
+<footer>
+© 2026 zupply. All Rights Reserved.
+</footer>
+
+</body>
+</html>
